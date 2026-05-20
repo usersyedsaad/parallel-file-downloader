@@ -1,0 +1,135 @@
+---
+pid: 8700
+cwd: |
+  C:\Users\HP
+active_command: |
+  powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\HP\.cursor\projects\empty-window\deploy-pipeline.ps1"
+last_command: nvm install 20
+last_exit_code: 1
+---
+PS C:\Users\HP> gh auth status
+gh : The term 'gh' is not recognized as the 
+name of a cmdlet, function, script file, or   
+operable program. Check the spelling of the   
+name, or if a path was included, verify that  
+the path is correct and try again.
+At line:1 char:1
++ gh auth status
++ ~~
+    + CategoryInfo          : ObjectNotFound: 
+    (gh:String) [], CommandNotFoundException  
+    + FullyQualifiedErrorId : CommandNotFound 
+   Exception
+ 
+PS C:\Users\HP> 
+ *  History restored 
+
+PS C:\Users\HP> gh auth login
+? Where do you use GitHub? GitHub.com
+? What is your preferred protocol for Git operations on this host? HTTPS
+? Authenticate Git with your GitHub credentials? Yes
+? How would you like to authenticate GitHub CLI? Login with a web browser                     
+! First copy your one-time code: 3BF2-EC5D     
+Press Enter to open https://github.com/login/device in your browser... 
+PS C:\Users\HP> ^C
+PS C:\Users\HP> gh auth login
+? Where do you use GitHub? GitHub.com
+? What is your preferred protocol for Git operations on this host? HTTPS
+? Authenticate Git with your GitHub credentials? Yes
+? How would you like to authenticate GitHub CLI? Login with a web browser                     
+
+! First copy your one-time code: 4A47-2613     
+Press Enter to open https://github.com/login/device in your browser... 
+PS C:\Users\HP> gh auth status
+You are not logged into any GitHub hosts. To log in, run: gh auth login
+PS C:\Users\HP> gh auth login
+? Where do you use GitHub? GitHub.com
+? What is your preferred protocol for Git operations on this host? HTTPS
+? Authenticate Git with your GitHub credentials? Yes
+? How would you like to authenticate GitHub CLI? Login with a web browser                     
+
+! First copy your one-time code: E0C9-F555     
+Press Enter to open https://github.com/login/device in your browser...
+✓ Authentication complete.
+- gh config set -h github.com git_protocol https
+✓ Configured git protocol
+✓ Logged in as usersyedsaad
+PS C:\Users\HP> npm install -g vercel
+npm warn deprecated tar@7.5.7: Old versions of 
+cized security vulnerabilities, which have beenupport for old versions may be purchased (at ex
+
+added 336 packages in 6m
+
+37 packages are looking for funding
+  run `npm fund` for details
+npm notice
+npm notice New minor version of npm available! 
+11.6.2 -> 11.14.1
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1
+npm notice To update run: npm install -g npm@11.14.1
+npm notice
+PS C:\Users\HP>  vercel login
+> NOTE: The Vercel CLI now collects telemetry regarding usage of the CLI.
+dmap and prioritize features.
+> You can learn more, including how to opt-out 
+if you'd not like to participate in this program, by visiting the following URL:
+> https://vercel.com/docs/cli/about-telemetry  
+>
+  Visit https://vercel.com/oauth/device?user_code=JCHS-RKTJ
+
+  Congratulations! You are now signed in.      
+
+  To deploy something, run `vercel`.
+
+  💡 To deploy every commit automatically,     
+  connect a Git Repository (vercel.link/git (https://vercel.link/git)).
+PS C:\Users\HP> node --version
+v24.12.0
+PS C:\Users\HP> python --version
+Python 3.14.2
+PS C:\Users\HP> nvm install 20
+nvm : The term 'nvm' is not recognized as the  
+name of a cmdlet, function, script file, or    
+operable program. Check the spelling of the    
+name, or if a path was included, verify that   
+the path is correct and try again.
+At line:1 char:1
++ nvm install 20
++ ~~~
+    + CategoryInfo          : ObjectNotFound:  
+    (nvm:String) [], CommandNotFoundExceptio   
+  n
+    + FullyQualifiedErrorId : CommandNotFound  
+   Exception
+ 
+PS C:\Users\HP> powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\HP\.cursor\projects\empty-window\deploy-pipeline.ps1"
+[2026-05-21T01:15:44.5569392+05:00] Step 1: npm install + build
+
+added 104 packages, and audited 105 packages in 1m
+
+26 packages are looking for funding
+  run `npm fund` for details
+
+2 moderate severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+[2026-05-21T01:16:48.4379711+05:00] npm install exit: 0
+
+> parallel-file-downloader-frontend@1.0.0 build> next build
+
+   Γû▓ Next.js 15.5.18
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully in 13.7s
+   Linting and checking validity of types ...  
+   Collecting page data ...
+   Generating static pages (0/4) ...
+   Generating static pages (1/4) 
+   Generating static pages (2/4) 
+   Generating static pages (3/4) 
+ Γ£ô Generating static pages (4/4)
+   Finalizing page optimization ...
+   Collecting build traces ...

@@ -1,0 +1,12 @@
+---
+cwd: "C:\\Users\\HP"
+command: "echo hello > \"C:\\Users\\HP\\.cursor\\projects\\empty-window\\shell-test.txt\""
+started_at: 2026-05-20T18:52:31.083Z
+running_for_ms: 8        
+---
+
+---
+error: "Sandbox policy 'workspace_readwrite' is not supported on this system. Ensure the sandbox helper binary is available, or use 'insecure_none'. Reason: Windows sandbox helper only provides network proxy, not filesystem isolation"
+elapsed_ms: 10
+ended_at: 2026-05-20T18:52:31.093Z
+---

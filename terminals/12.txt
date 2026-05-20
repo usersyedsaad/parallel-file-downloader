@@ -1,0 +1,6 @@
+---
+pid: 16060
+cwd: |
+  C:\Users\HP
+---
+PS C:\Users\HP> 

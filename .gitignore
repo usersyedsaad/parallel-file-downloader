@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+.next/
+out/
+dist/
+.vercel/
+*.egg-info/
+.DS_Store
+Thumbs.db
